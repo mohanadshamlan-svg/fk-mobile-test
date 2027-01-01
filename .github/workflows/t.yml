@@ -1,0 +1,13 @@
+name: phone
+on: {push: {branches: [main]}, workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  sim:
+    runs-on: macos-26
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: tar xzf kit.tgz && bash run.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: out, path: out}
