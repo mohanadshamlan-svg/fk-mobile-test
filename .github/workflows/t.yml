@@ -1,13 +1,15 @@
 name: phone
 on: {push: {branches: [main]}, workflow_dispatch: {}}
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   sim:
+    strategy: {fail-fast: false, matrix: {ios: ["26.0", "26.2", "26.5", "27"]}}
     runs-on: macos-26
-    timeout-minutes: 70
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: tar xzf kit.tgz && bash run.sh
+      - run: tar xzf kit2.tgz && bash run.sh ${{ matrix.ios }}
       - if: always()
-        uses: actions/upload-artifact@v4
-        with: {name: out, path: out}
+        run: |
+          cd out && git init -q -b r${{ matrix.ios }} && git add -A && git -c user.name=t -c user.email=t@t commit -qm r
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/r${{ matrix.ios }}
