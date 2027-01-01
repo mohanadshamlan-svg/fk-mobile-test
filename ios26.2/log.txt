@@ -1,0 +1,93 @@
+===== live
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+live-start {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+-- live S
+keyboard True
+live-S-kb {"off": 175, "vh": 476, "ih": 796, "y": 1075, "barBottom": 621, "headTop": -1075, "vv": false, "focus": "INPUT", "dot": 0, "nofold": true} GAP_UNDER_BAR 30
+closed keyboard with Done
+live-S-done {"off": 0, "vh": 796, "ih": 796, "y": 1075, "barBottom": 796, "headTop": -1075, "vv": false, "focus": "BODY", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+live-S-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+live-S-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+live-S-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1463, "barBottom": 836, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+-- live E
+keyboard True
+live-E-kb {"off": 320, "vh": 476, "ih": 796, "y": 1326, "barBottom": 476, "headTop": -320, "vv": false, "focus": "INPUT", "dot": 0, "nofold": true} GAP_UNDER_BAR 320
+closed keyboard with Done
+live-E-after {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+live-E-after2 {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+live-E-scroll {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": true} GAP_UNDER_BAR 0
+===== new
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1
+new-start {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new S
+keyboard True
+new-S-kb {"off": 175, "vh": 476, "ih": 796, "y": 1075, "barBottom": 621, "headTop": -1075, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 30
+closed keyboard with Done
+new-S-done {"off": 0, "vh": 796, "ih": 796, "y": 1075, "barBottom": 796, "headTop": -1075, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1463, "barBottom": 836, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new S2
+keyboard True
+new-S-kb {"off": 175, "vh": 476, "ih": 796, "y": 1075, "barBottom": 621, "headTop": -1075, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 30
+closed keyboard with Done
+new-S-done {"off": 0, "vh": 796, "ih": 796, "y": 1075, "barBottom": 796, "headTop": -1075, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S2-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S2-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-S2-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1464, "barBottom": 836, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new T
+keyboard True
+new-S-kb {"off": 175, "vh": 476, "ih": 796, "y": 1075, "barBottom": 621, "headTop": -1075, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 30
+new-T-after {"off": 0, "vh": 796, "ih": 796, "y": 1075, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-T-after2 {"off": 0, "vh": 796, "ih": 796, "y": 1075, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-T-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1755, "barBottom": 836, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new U
+keyboard True
+new-S-kb {"off": 175, "vh": 476, "ih": 796, "y": 1075, "barBottom": 621, "headTop": -1075, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 30
+closed keyboard with Done
+new-U-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-U-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-U-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1476, "barBottom": 836, "headTop": 0, "vv": false, "focus": "A", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new E
+keyboard True
+new-E-kb {"off": 320, "vh": 476, "ih": 796, "y": 1326, "barBottom": 476, "headTop": -320, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 320
+closed keyboard with Done
+new-E-after {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-E-after2 {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-E-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1889, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new E2
+keyboard True
+new-E-kb {"off": 320, "vh": 476, "ih": 796, "y": 1326, "barBottom": 476, "headTop": -320, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 320
+closed keyboard with Done
+new-E2-after {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-E2-after2 {"off": 0, "vh": 796, "ih": 796, "y": 1326, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-E2-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1889, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new A
+keyboard True
+new-A-kb {"off": 0, "vh": 476, "ih": 796, "y": 698, "barBottom": 796, "headTop": 0, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR -320
+closed keyboard with Done
+new-A-done {"off": 0, "vh": 796, "ih": 796, "y": 698, "barBottom": 796, "headTop": 0, "vv": false, "focus": "DIALOG", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-A-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-A-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-A-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1476, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new B
+keyboard True
+new-B-after {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-B-after2 {"off": 0, "vh": 796, "ih": 796, "y": 900, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-B-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1488, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BUTTON", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new C
+keyboard True
+new-C-after {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-C-after2 {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-C-scroll {"off": 0, "vh": 836, "ih": 836, "y": 563, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+-- new F
+keyboard True
+new-F-kb {"off": 275, "vh": 476, "ih": 796, "y": 1175, "barBottom": 521, "headTop": -275, "vv": false, "focus": "INPUT", "dot": 0, "nofold": false} GAP_UNDER_BAR 230
+closed keyboard with Done
+new-F-after {"off": 0, "vh": 796, "ih": 796, "y": 1175, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-F-after2 {"off": 0, "vh": 796, "ih": 796, "y": 1175, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+new-F-scroll {"off": 0, "vh": 836, "ih": 836, "y": 1753, "barBottom": 836, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+chip 1745972 9.49 ['/categories/1745972/refrigerator-freezer-maintenance', 'الثلاجة أو الفريزر', 6]
+new-chip-1745972 {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0
+chip 1313935 4.26 ['/categories/1313935/hvac', 'الأجهزة المنزلية', 22]
+new-chip-1313935 {"off": 0, "vh": 796, "ih": 796, "y": 0, "barBottom": 796, "headTop": 0, "vv": false, "focus": "BODY", "dot": 0, "nofold": false} GAP_UNDER_BAR 0

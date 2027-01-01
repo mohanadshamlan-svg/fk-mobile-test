@@ -1,0 +1,80 @@
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"WEBVIEW_10834.1"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 2 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var V=visualViewport,b=document.getElementById('fk-mbar').getBoundingClientRect(),h=document.querySelector('header').getBoundingClientRect();return {off:Math.round(V.offsetTop),vh:Math.round(V.height),ih:innerHeight,y:Math.round(scrollY),barBottom:Math.round(b.bottom),headTop:Math.round(h.top),vv:document.documentElement.classList.contains('fk-vv'),focus:document.activeElement.tagName,dot:[].filter.call(document.querySelectorAll('main p.text-foreground'),function(x){return /\\.00/.test(x.textContent)}).length,nofold:document.documentElement.classList.contains('fk-nofold')}","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 5 ms - 123
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 200 224 ms - 986976
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var V=visualViewport,b=document.getElementById('fk-mbar').getBoundingClientRect(),h=document.querySelector('header').getBoundingClientRect();return {off:Math.round(V.offsetTop),vh:Math.round(V.height),ih:innerHeight,y:Math.round(scrollY),barBottom:Math.round(b.bottom),headTop:Math.round(h.top),vv:document.documentElement.classList.contains('fk-vv'),focus:document.activeElement.tagName,dot:[].filter.call(document.querySelectorAll('main p.text-foreground'),function(x){return /\\.00/.test(x.textContent)}).length,nofold:document.documentElement.classList.contains('fk-nofold')}","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 29 ms - 123
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 200 244 ms - 986976
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 1 ms - 27
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"NATIVE_APP"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 0 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/window/rect 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/window/rect 200 475 ms - 48
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"mobile: dragFromToWithVelocity","args":[{"fromX":220,"fromY":669.1999999999999,"toX":220,"toY":382.40000000000003,"pressDuration":0.05,"velocity":900,"holdDuration":0.01}]}
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Proxying to WDA with an unknown route: POST /wda/pressAndDragWithVelocity
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 3952 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"WEBVIEW_10834.1"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 8 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var V=visualViewport,b=document.getElementById('fk-mbar').getBoundingClientRect(),h=document.querySelector('header').getBoundingClientRect();return {off:Math.round(V.offsetTop),vh:Math.round(V.height),ih:innerHeight,y:Math.round(scrollY),barBottom:Math.round(b.bottom),headTop:Math.round(h.top),vv:document.documentElement.classList.contains('fk-vv'),focus:document.activeElement.tagName,dot:[].filter.call(document.querySelectorAll('main p.text-foreground'),function(x){return /\\.00/.test(x.textContent)}).length,nofold:document.documentElement.classList.contains('fk-nofold')}","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 11 ms - 123
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 200 253 ms - 1089576
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/url {"url":"http://localhost:8002/categories/1745967/air-conditioning-maintenance"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/url 200 1000 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 200 4 ms - 42
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"WEBVIEW_10834.1"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 1 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var e=document.querySelector('#fk-catbar a[href*=\"1745972\"]');e.scrollIntoView({block:'nearest'});var b=e.getBoundingClientRect();return [b.left+b.width/2,b.top+b.height/2]","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 7 ms - 27
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"return document.querySelector('#fk-catbar a[href*=\"1745972\"]')","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 5 ms - 101
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/appium/settings {"settings":{"nativeWebTap":true}}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/appium/settings 200 1 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/element/:wdc:1798821867888/click {}
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Unable to do simple native web tap. Attempting to convert coordinates
+[38;5;176m[e71850cc][0m[38;5;87m[RemoteDebugger][0m Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:10834': {"targetId":"frame-12884901916","type":"frame","isPaused":true}
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Proxying to WDA with an unknown route: POST /wda/tap
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Proxying to WDA with an unknown route: POST /wda/tap
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Proxying to WDA with an unknown route: POST /wda/tap
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/element/:wdc:1798821867888/click 200 7911 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"return [location.pathname,document.querySelector('main h1').textContent,document.querySelectorAll('[data-product-card]').length]","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 15 ms - 105
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 200 4 ms - 42
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"WEBVIEW_10834.1"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 1 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var V=visualViewport,b=document.getElementById('fk-mbar').getBoundingClientRect(),h=document.querySelector('header').getBoundingClientRect();return {off:Math.round(V.offsetTop),vh:Math.round(V.height),ih:innerHeight,y:Math.round(scrollY),barBottom:Math.round(b.bottom),headTop:Math.round(h.top),vv:document.documentElement.classList.contains('fk-vv'),focus:document.activeElement.tagName,dot:[].filter.call(document.querySelectorAll('main p.text-foreground'),function(x){return /\\.00/.test(x.textContent)}).length,nofold:document.documentElement.classList.contains('fk-nofold')}","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 79 ms - 120
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 200 238 ms - 676632
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var e=document.querySelector('#fk-catbar a[href*=\"1313935\"]');e.scrollIntoView({block:'nearest'});var b=e.getBoundingClientRect();return [b.left+b.width/2,b.top+b.height/2]","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 7 ms - 25
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"return document.querySelector('#fk-catbar a[href*=\"1313935\"]')","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 13 ms - 101
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/appium/settings {"settings":{"nativeWebTap":true}}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/appium/settings 200 2 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/element/:wdc:1798821867889/click {}
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Unable to do simple native web tap. Attempting to convert coordinates
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Proxying to WDA with an unknown route: POST /wda/tap
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/element/:wdc:1798821867889/click 200 2559 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"return [location.pathname,document.querySelector('main h1').textContent,document.querySelectorAll('[data-product-card]').length]","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 10 ms - 75
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/contexts 200 6 ms - 42
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context {"name":"WEBVIEW_10834.1"}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/context 200 1 ms - 14
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync {"script":"var V=visualViewport,b=document.getElementById('fk-mbar').getBoundingClientRect(),h=document.querySelector('header').getBoundingClientRect();return {off:Math.round(V.offsetTop),vh:Math.round(V.height),ih:innerHeight,y:Math.round(scrollY),barBottom:Math.round(b.bottom),headTop:Math.round(h.top),vv:document.documentElement.classList.contains('fk-vv'),focus:document.activeElement.tagName,dot:[].filter.call(document.querySelectorAll('main p.text-foreground'),function(x){return /\\.00/.test(x.textContent)}).length,nofold:document.documentElement.classList.contains('fk-nofold')}","args":[]}
+[38;5;86m[HTTP][0m <-- POST /session/e71850cc-9b99-4634-8631-c6461888d9ce/execute/sync 200 8 ms - 120
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 
+[38;5;86m[HTTP][0m <-- GET /session/e71850cc-9b99-4634-8631-c6461888d9ce/screenshot 200 243 ms - 670212
+[38;5;176m[e71850cc][0m[38;5;86m[HTTP][0m --> DELETE /session/e71850cc-9b99-4634-8631-c6461888d9ce 
+[38;5;176m[e71850cc][0m[38;5;123m[BaseDriver][0m Unsubscribing 3cd6d4d3-7179-4050-ba1e-9d28602f29c1 from topic 'xcuitest:sessionUdidClaimed'
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Releasing connections for FE35E0E6-E9D0-43D9-B622-8DC82794E7D8 device on any port number
+[38;5;176m[e71850cc][0m[38;5;163m[XCUITestDriver@3cd6][0m Found cached connections to release: ["FE35E0E6-E9D0-43D9-B622-8DC82794E7D8:8100","FE35E0E6-E9D0-43D9-B622-8DC82794E7D8:9100"]
+[38;5;176m[e71850cc][0m[38;5;222m[AppiumDriver@ff5c][0m Removing session e71850cc-9b99-4634-8631-c6461888d9ce from our master session list
+[38;5;86m[HTTP][0m <-- DELETE /session/e71850cc-9b99-4634-8631-c6461888d9ce 200 1406 ms - 14
